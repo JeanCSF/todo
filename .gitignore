@@ -14,3 +14,7 @@ writable/debugbar/*
 .env
 
 
+
+# Framework and dependencies
+/system/
+/vendor/
